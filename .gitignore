@@ -1,0 +1,9 @@
+@"
+__pycache__/
+*.pyc
+*.xlsx
+*.jsonl
+*.log
+scrape_log.txt
+certificates/
+"@ | Set-Content -Path .gitignore
